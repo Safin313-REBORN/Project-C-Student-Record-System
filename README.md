@@ -15,7 +15,7 @@
 
 <br/>
 
-<a href="https://github.com/Safin313-stack/Project-C-Student-Record-System/blob/main/(PROJECT)_Student_Record_System.c">
+<a href="https://github.com/Safin313-REBORN/Project-C-Student-Record-System/blob/main/(PROJECT)_Student_Record_System.c">
   <img src="https://img.shields.io/badge/-%F0%9F%92%BB%20%20VIEW%20SOURCE%20%20%E2%86%92-1a0f2e?style=for-the-badge&logoColor=white" alt="View Source" height="42"/>
 </a>
 
@@ -266,9 +266,9 @@ C Developer · Front-end Developer
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Safin313--stack-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Safin313-stack)
+[![GitHub](https://img.shields.io/badge/GitHub-Safin313--REBORN-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Safin313-REBORN)
 &nbsp;
-[![Source Code](https://img.shields.io/badge/Source%20Code-View%20File-1a0f2e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Safin313-stack/Project-C-Student-Record-System/blob/main/(PROJECT)_Student_Record_System.c)
+[![Source Code](https://img.shields.io/badge/Source%20Code-View%20File-1a0f2e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Safin313-REBORN/Project-C-Student-Record-System/blob/main/(PROJECT)_Student_Record_System.c)
 
 <br/>
 
